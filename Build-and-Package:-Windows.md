@@ -18,3 +18,6 @@ _These instructions are incomplete and inaccurate_
       * _File > Open_ the .iss file: _C:\Users\{username}\{folder}\BlocklyPropLauncher\package\blocklyproplauncher-installer.iss_
       * Select _Build > Compile_
     * Now the installer executable will be in the __./dist__ subfolder.
+  * Additional Notes
+    * Need to use [Resource Tuner](http://www.heaventools.com/download-resource-editor.htm) to edit the internal resources (Icons, names, versions, and descriptions) of the nw.exe (later BlocklyProp Launcher.ede).
+    * Need to use [IcoFx](https://icofx.ro) (if needed) to edit the .ico (Win) and/or .icns (Mac) files to be used as resources of the above.
