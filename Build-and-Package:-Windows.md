@@ -1,7 +1,7 @@
 These steps need to be performed on a [pre-configured development system](https://github.com/parallaxinc/BlocklyPropClient/wiki/Developers) every time a new installation package is desired.
 
 ## Windows Building & Packaging
-
+_These instructions are incomplete and inaccurate_
   * Build the BlocklyProp Launcher
     * Open a command window
     * Check out the needed branch from the _BlocklyPropClient_Web_ repository
