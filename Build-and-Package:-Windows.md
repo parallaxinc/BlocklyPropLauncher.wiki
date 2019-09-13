@@ -8,6 +8,8 @@ _These instructions are incomplete and inaccurate_
       * in Git command line: 
         * _$ cd C:\Users\{username}\{folder}\BlocklyPropLauncher_
         * _$ git checkout origin {branch}_
+    * That's it! the source can be run from here- there's no need for a build process; however, releasing and packing tasks extra steps
+  * Make Release
     * Run the build script from within the repository directory:
       * _$ ./MakeRelease_
         * This builds and stores the application files in the __./release__ subfolder
@@ -27,6 +29,8 @@ _These instructions are incomplete and inaccurate_
       * __FileVersion:__ <app_version_number>
       * __CompanyShortName:__ Parallax
       * __ProductShortName:__ BP Launcher
+  * Append the zipped-up release package to the updated nw.exe and rename
+    * copy /b nw.exe+BPLauncher.nw BPLauncher.exe
   * Package BlocklyProp Launcher
     * Run InnoSetup
     * Open the installer script
