@@ -12,6 +12,21 @@ _These instructions are incomplete and inaccurate_
       * _$ ./MakeRelease_
         * This builds and stores the application files in the __./release__ subfolder
       * Zip up the contents of the __release__ subfolder (the contents, not the folder)
+  * Download and touch-up desired nw.js release
+    * Download stable release (not -rcx, -alphax, or -betax) from http://dl.nwjs.io/
+    * Extract it into folder
+    * Open nw.exe using Resource Tuner
+    * Replace the *Icon Group > IDR_MAINFRAME English* with the __blocklyprop.ico__ file
+    * Update the *Version > 1: English* items as follows:
+      * __CompanyName:__ Parallax Inc.
+      * __FileDescription:__ BlocklyProp Launcher - NW.js v0.40.2 package 
+      * __FileVersion:__ <app_version_number>
+      * __LegalCopyright:__ Copyright 2019, Parallax Inc. and the NW.js community and The Chromium Authors. All rights reserved.
+      * __OriginalFilename:__ BlocklyPropLauncher.exe
+      * __ProductName:__ BlocklyProp Launcher
+      * __FileVersion:__ <app_version_number>
+      * __CompanyShortName:__ Parallax
+      * __ProductShortName:__ BP Launcher
   * Package BlocklyProp Launcher
     * Run InnoSetup
     * Open the installer script
