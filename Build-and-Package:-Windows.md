@@ -19,7 +19,7 @@ _These instructions are incomplete and inaccurate_
     * Save it to __<project folder>/package/win-resources/__
     * Extract it into __<project folder>/package/win-resources/dependencies/__ folder
     * Move (don't copy) the __nw.exe__ file from the __dependencies__ folder up into the __win-resources__ folder
-    * Rename the __nw.exe__ file to __nw-v#.##.#-win-xAA.exe__ **where # and A exactly matches that of the stable release archive file**
+    * Rename the __nw.exe__ file to __nw-v#.##.#-win-xAA.exe__ _;where # and A exactly matches that of the stable release archive file_
     * Open the __nw-v...exe__ file using Resource Tuner
     * Replace the *Icon Group > IDR_MAINFRAME English* with the __blocklyprop.ico__ file
       * Select *IDR_MAINFRAME English*, right-click and choose *Resource Tools > Add or Replace Icon within Icon Group* (or press SHIFT+CTRL+R)
