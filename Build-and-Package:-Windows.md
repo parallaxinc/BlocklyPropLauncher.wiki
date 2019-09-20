@@ -20,22 +20,24 @@ _These instructions are incomplete and inaccurate_
     * Extract it into **<project folder>/package/win-resources/dependencies/** folder
     * Move (don't copy) the **nw.exe** file from the **dependencies** folder up into the **win-resources** folder
     * Rename the **nw.exe** file to **nw-v#.##.#-win-xAA.exe** _;where # and A exactly matches that of the stable release archive file_
-    * Open the **nw-v...exe** file using Resource Tuner
-    * Replace the *Icon Group > IDR_MAINFRAME English* with the **blocklyprop.ico** file
-      * Select *IDR_MAINFRAME English*, right-click and choose *Resource Tools > Add or Replace Icon within Icon Group* (or press SHIFT+CTRL+R)
-    * Update the *Version > 1: English* items as follows:
-      * **CompanyName:** Parallax Inc.
-      * **FileDescription:** BlocklyProp Launcher - NW.js v#.##.# package _;where # exactly matches that of the stable release archive file_
-      * **LegalCopyright:** Copyright 2019, Parallax Inc. and the NW.js community and The Chromium Authors. All rights reserved.
-      * **ProductName:** BlocklyProp Launcher
-      * **CompanyShortName:** Parallax
-      * **ProductShortName:** BP Launcher
+    * Touch-up **nw-v*.exe** file's attributes
+      * Open the **nw-v...exe** file using Resource Tuner
+      * Replace the *Icon Group > IDR_MAINFRAME English* with the **blocklyprop.ico** file
+        * Select *IDR_MAINFRAME English*, right-click and choose *Resource Tools > Add or Replace Icon within Icon Group* (or press SHIFT+CTRL+R)
+      * Update the *Version > 1: English* items as follows:
+        * **CompanyName:** Parallax Inc.
+        * **FileDescription:** BlocklyProp Launcher - NW.js v#.##.# package _;where # exactly matches that of the stable release archive file_
+        * **LegalCopyright:** Copyright 2019, Parallax Inc. and the NW.js community and The Chromium Authors. All rights reserved.
+        * **ProductName:** BlocklyProp Launcher
+        * **CompanyShortName:** Parallax
+        * **ProductShortName:** BP Launcher
   * Append the zipped-up release package to the updated nw.exe and rename
     * copy /b nw.exe+BPLauncher.nw BPLauncher.exe
-  * Open **BPLauncher.exe** using Resource Tuner
-    * Update the *Version > 1: English* items as follows:
-      * In the **Object Inspector** (lower-left), set the Product Version's Major, Minor, and Release properly (do not change the File Version)
-      * Click the "P" button to update the ProductVersion string.  Remove the patch value, if desired.
+  * Touch up **BPLauncher.exe** product version
+    * Open **BPLauncher.exe** using Resource Tuner
+      * Update the *Version > 1: English* items as follows:
+        * In the **Object Inspector** (lower-left), set the Product Version's Major, Minor, and Release properly (do not change the File Version)
+        * Click the "P" button to update the ProductVersion string.  Remove the patch value, if desired.
   * Package BlocklyProp Launcher
     * Run InnoSetup
     * Open the installer script
