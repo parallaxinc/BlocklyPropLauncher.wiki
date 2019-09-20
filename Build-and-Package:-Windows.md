@@ -25,7 +25,7 @@ _These instructions are incomplete and inaccurate_
       * Select *IDR_MAINFRAME English*, right-click and choose *Resource Tools > Add or Replace Icon within Icon Group* (or press SHIFT+CTRL+R)
     * Update the *Version > 1: English* items as follows:
       * __CompanyName:__ Parallax Inc.
-      * __FileDescription:__ BlocklyProp Launcher - NW.js v#.##.# package ;where # exactly matches that of the stable release archive file
+      * __FileDescription:__ BlocklyProp Launcher - NW.js v#.##.# package __;where # exactly matches that of the stable release archive file__
       * __FileVersion:__ <app_version_number>
       * __LegalCopyright:__ Copyright 2019, Parallax Inc. and the NW.js community and The Chromium Authors. All rights reserved.
       * __OriginalFilename:__ BlocklyPropLauncher.exe
