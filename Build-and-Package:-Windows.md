@@ -26,8 +26,6 @@ _These instructions are incomplete and inaccurate_
     * Update the *Version > 1: English* items as follows:
       * **CompanyName:** Parallax Inc.
       * **FileDescription:** BlocklyProp Launcher - NW.js v#.##.# package _;where # exactly matches that of the stable release archive file_
-      * In the **Object Inspector** (lower-left), set the Product Version's Major, Minor, and Release properly (do not change the File Version)
-      * Click the "P" button to update the ProductVersion string.  Remove the patch value, if desired.
       * **LegalCopyright:** Copyright 2019, Parallax Inc. and the NW.js community and The Chromium Authors. All rights reserved.
       * **ProductName:** BlocklyProp Launcher
       * **CompanyShortName:** Parallax
