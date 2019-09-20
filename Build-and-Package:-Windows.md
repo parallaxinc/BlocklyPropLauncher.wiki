@@ -16,7 +16,8 @@ _These instructions are incomplete and inaccurate_
       * Zip up the contents of the __release__ subfolder (the contents, not the folder)
   * Download and touch-up desired nw.js release
     * Download stable release (not -rcx, -alphax, or -betax) from http://dl.nwjs.io/
-    * Extract it into folder
+    * Save it to <project folder>/package/win-resources/
+    * Extract it into ~~~dependencies~~~ folder
     * Open nw.exe using Resource Tuner
     * Replace the *Icon Group > IDR_MAINFRAME English* with the __blocklyprop.ico__ file
     * Update the *Version > 1: English* items as follows:
