@@ -16,9 +16,11 @@ _These instructions are incomplete and inaccurate_
       * Zip up the contents of the __release__ subfolder (the contents, not the folder)
   * Download and touch-up desired nw.js release
     * Download stable release (not -rcx, -alphax, or -betax) from http://dl.nwjs.io/
-    * Save it to <project folder>/package/win-resources/
-    * Extract it into ```dependencies``` folder
-    * Open nw.exe using Resource Tuner
+    * Save it to __<project folder>/package/win-resources/__
+    * Extract it into __<project folder>/package/win-resources/dependencies/__ folder
+    * Move (don't copy) the __nw.exe__ file from the __dependencies__ folder up into the __win-resources__ folder
+    * Rename the __nw.exe__ file to __nw-v#.##.#-win-xAA.exe__ where # and A exactly matches that of the stable release archive file
+    * Open the __nw-v...exe__ file using Resource Tuner
     * Replace the *Icon Group > IDR_MAINFRAME English* with the __blocklyprop.ico__ file
     * Update the *Version > 1: English* items as follows:
       * __CompanyName:__ Parallax Inc.
