@@ -32,9 +32,11 @@ _These instructions are incomplete and inaccurate_
         * **CompanyShortName:** Parallax
         * **ProductShortName:** BP Launcher
   * Append the zipped-up release package to the updated nw.exe and rename
-    * copy /b nw.exe+BPLauncher.nw BPLauncher.exe
+    * From inside the **<project_folder>/package/win-resources/nwjs/dependencies/** folder...
+      * Open a CMD window (not Git Bash)
+      * Run this command: ```copy /b ..\nw-v*.exe + ..\..\..\..\BP_v*.zip BPLauncher.exe```
   * Touch up **BPLauncher.exe** product version
-    * Open **BPLauncher.exe** using Resource Tuner
+    * Open newly-created **dependencies/BPLauncher.exe** file using Resource Tuner
       * Update the *Version > 1: English* items as follows:
         * In the **Object Inspector** (lower-left), set the Product Version's Major, Minor, and Release properly (do not change the File Version)
         * Click the "P" button to update the ProductVersion string.  Remove the patch value, if desired.
