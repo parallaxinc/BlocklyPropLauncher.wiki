@@ -34,6 +34,10 @@ _These instructions are incomplete and inaccurate_
       * **ProductShortName:** BP Launcher
   * Append the zipped-up release package to the updated nw.exe and rename
     * copy /b nw.exe+BPLauncher.nw BPLauncher.exe
+  * Open **BPLauncher.exe** using Resource Tuner
+    * Update the *Version > 1: English* items as follows:
+      * In the **Object Inspector** (lower-left), set the Product Version's Major, Minor, and Release properly (do not change the File Version)
+      * Click the "P" button to update the ProductVersion string.  Remove the patch value, if desired.
   * Package BlocklyProp Launcher
     * Run InnoSetup
     * Open the installer script
