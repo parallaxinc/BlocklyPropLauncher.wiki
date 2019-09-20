@@ -22,7 +22,7 @@ _These instructions are incomplete and inaccurate_
     * Rename the __nw.exe__ file to __nw-v#.##.#-win-xAA.exe__ where # and A exactly matches that of the stable release archive file
     * Open the __nw-v...exe__ file using Resource Tuner
     * Replace the *Icon Group > IDR_MAINFRAME English* with the __blocklyprop.ico__ file
-      * Select *IDR_MAINFRAME English*, right-click and choose *Resource Tools > Add or Replace Icon within Icon Group* (or press SHIFT+CTRL+R
+      * Select *IDR_MAINFRAME English*, right-click and choose *Resource Tools > Add or Replace Icon within Icon Group* (or press SHIFT+CTRL+R)
     * Update the *Version > 1: English* items as follows:
       * __CompanyName:__ Parallax Inc.
       * __FileDescription:__ BlocklyProp Launcher - NW.js v0.40.2 package 
