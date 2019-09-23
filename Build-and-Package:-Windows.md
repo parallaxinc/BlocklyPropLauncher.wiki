@@ -26,9 +26,9 @@ _These instructions are incomplete and inaccurate_
         * Select *IDR_MAINFRAME English*, right-click and choose *Resource Tools > Add or Replace Icon within Icon Group* (or press SHIFT+CTRL+R)
       * Update the *Version > 1: English* items as follows:
         * **CompanyName:** Parallax Inc.
-        * **FileDescription:** BlocklyProp Launcher - NW.js v#.##.# package _;where # exactly matches that of the stable release archive file_
+        * **FileDescription:** BlocklyProp Launcher
         * **LegalCopyright:** Copyright 2019, Parallax Inc. and the NW.js community and The Chromium Authors. All rights reserved.
-        * **ProductName:** BlocklyProp Launcher
+        * **ProductName:** BlocklyProp Launcher - packaged with NW.js
         * **CompanyShortName:** Parallax
         * **ProductShortName:** BP Launcher
   * Append the zipped-up release package to the updated nw.exe and rename
@@ -38,8 +38,8 @@ _These instructions are incomplete and inaccurate_
   * Touch up **BPLauncher.exe** product version
     * Open newly-created **dependencies/BPLauncher.exe** file using Resource Tuner
       * Update the *Version > 1: English* items as follows:
-        * In the **Object Inspector** (lower-left), set the Product Version's Major, Minor, and Release properly (do not change the File Version)
-        * Click the "P" button to update the ProductVersion string.  Remove the patch value, if desired.
+        * In the **Object Inspector** (lower-left), set the File Version's Major, Minor, and Release properly (do not change the Product Version)
+        * Click the "F" button to update the FileVersion string.  Remove the build value, if desired.
   * Package BlocklyProp Launcher
     * Run InnoSetup
     * Open the installer script
