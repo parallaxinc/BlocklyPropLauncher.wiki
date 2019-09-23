@@ -27,7 +27,7 @@ _These instructions are incomplete and inaccurate_
       * Update the *Version > 1: English* items as follows:
         * **CompanyName:** Parallax Inc.
         * **FileDescription:** BlocklyProp Launcher
-        * **LegalCopyright:** Copyright 2019, Parallax Inc. and the NW.js community and The Chromium Authors. All rights reserved.
+        * **LegalCopyright:** Copyright 2019, Parallax Inc., the NW.js community, and The Chromium Authors. All rights reserved.
         * **ProductName:** BlocklyProp Launcher - packaged with NW.js
         * **CompanyShortName:** Parallax
         * **ProductShortName:** BP Launcher
