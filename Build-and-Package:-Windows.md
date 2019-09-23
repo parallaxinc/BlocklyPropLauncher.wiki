@@ -35,7 +35,7 @@ _These instructions are incomplete and inaccurate_
   * Append the zipped-up release package to the updated nw.exe and rename
     * From inside the **<project_folder>/package/win-resources/nwjs/dependencies/** folder...
       * Open a CMD window (not Git Bash)
-      * Run this command: ```copy /b ..\nw-v*.exe + ..\..\..\..\BP_v*.zip BPLauncher.exe```
+      * Run this command: ```copy /b ..\nw-v*.exe + ..\..\..\..\BPL_v*.zip BPLauncher.exe```
   * Touch up **BPLauncher.exe** product version
     * Open newly-created **dependencies/BPLauncher.exe** file using Resource Tuner
       * Update the *Version > 1: English* items as follows:
