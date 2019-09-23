@@ -14,6 +14,7 @@ _These instructions are incomplete and inaccurate_
       * _$ ./MakeRelease_
         * This builds and stores the application files in the **./release** subfolder
       * Zip up the contents of the **./release** subfolder (the contents, not the folder)
+      * Store the zip in the root folder as file BPL_v#.#.#.zip __;where # is the proper application version number__
   * Download and touch-up desired nw.js release
     * Download stable release (not -rcx, -alphax, or -betax) from http://dl.nwjs.io/
     * Save it to **<project folder>/package/win-resources/**
