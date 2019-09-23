@@ -40,13 +40,14 @@ _These instructions are incomplete and inaccurate_
     * Open newly-created **dependencies/BPLauncher.exe** file using Resource Tuner
       * Update the *Version > 1: English* items as follows:
         * In the **Object Inspector** (lower-left), set the File Version's Major, Minor, and Release properly (do not change the Product Version)
-        * Click the "F" button to update the FileVersion string.  Remove the build value, if desired.
+        * Click the "F" button to update the FileVersion string.  Remove the build value, if desired
   * Package BlocklyProp Launcher
     * Run InnoSetup
     * Open the installer script
       * _File > Open_ the .iss file: _C:\Users\{username}\{folder}\BlocklyPropLauncher\package\blocklyproplauncher-installer.iss_
       * Select _Build > Compile_
-    * Now the installer executable will be in the **./dist** subfolder.
+    * Now the installer executable will be in the **./dist** subfolder
+    * Code-sign the installer
   * Additional Notes
     * Need to use [Resource Tuner](http://www.heaventools.com/download-resource-editor.htm) to edit the internal resources (Icons, names, versions, and descriptions) of the nw.exe (later BlocklyProp Launcher.ede).
     * Need to use [IcoFx](https://icofx.ro) (if needed) to edit the .ico (Win) and/or .icns (Mac) files to be used as resources of the above.
