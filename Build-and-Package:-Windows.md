@@ -18,8 +18,8 @@ _These instructions are incomplete and inaccurate_
   * Download and touch-up desired nw.js release
     * Download stable release (not -rcx, -alphax, or -betax) from http://dl.nwjs.io/
     * Save it to **<project folder>/package/win-resources/**
-    * Extract it into **<project folder>/package/win-resources/dependencies/** folder
-    * Move (don't copy) the **nw.exe** file from the **dependencies** folder up into the **win-resources** folder
+    * Extract it into **<project folder>/package/win-resources/nwjs/dependencies/** folder
+    * Move (don't copy) the **nw.exe** file from the **dependencies** folder up into the **nwjs** folder
     * Rename the **nw.exe** file to **nw-v#.##.#-win-xAA.exe** _;where # and A exactly matches that of the stable release archive file_
     * Touch-up **nw-v*.exe** file's attributes
       * Open the **nw-v...exe** file using Resource Tuner
