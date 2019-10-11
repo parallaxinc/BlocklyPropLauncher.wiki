@@ -32,7 +32,7 @@ _These instructions are incomplete and inaccurate_
         * **ProductName:** BlocklyProp Launcher - packaged with NW.js
         * **CompanyShortName:** Parallax
         * **ProductShortName:** BP Launcher
-  * Append the zipped-up release package to the updated nw.exe and rename
+  * Append the zipped-up BPL release package to the updated nw.exe and rename
     * From inside the **<project_folder>/package/win-resources/nwjs/dependencies/** folder...
       * Open a CMD window (not Git Bash)
       * Run this command: ```copy /b ..\nw-v*.exe + ..\..\..\..\BPL_v*.zip BPLauncher.exe```
