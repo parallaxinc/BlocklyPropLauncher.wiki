@@ -48,6 +48,7 @@ _These instructions are incomplete and inaccurate_
       * _File > Open_ the .iss file: _C:\Users\{username}\{folder}\BlocklyPropLauncher\package\blocklyproplauncher-installer.iss_
       * Select _Build > Compile_
     * Now the installer executable will be in the **./release_exe** subfolder
+    * Rename the installer to: Setup-BPLauncher-v#.#.#.exe __;where # is the proper application version number__
     * Code-sign the installer
   * Additional Notes
     * Need to use [Resource Tuner](http://www.heaventools.com/download-resource-editor.htm) to edit the internal resources (Icons, names, versions, and descriptions) of the nw.exe (later BlocklyProp Launcher.ede).
