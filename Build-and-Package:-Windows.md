@@ -41,6 +41,7 @@ _These instructions are incomplete and inaccurate_
       * Update the *Version > 1: English* items as follows:
         * In the **Object Inspector** (lower-left), set the File Version's Major, Minor, and Release properly (do not change the Product Version)
         * Click the "F" button to update the FileVersion string.  Remove the build value, if desired
+    * Code-sign the BPLauncher.exe
   * Package BlocklyProp Launcher
     * Run InnoSetup
     * Open the installer script
