@@ -51,5 +51,6 @@ _These instructions are incomplete and inaccurate_
     * Rename the installer to: Setup-BPLauncher-v#.#.#.exe __;where # is the proper application version number__
     * Code-sign the installer
   * Additional Notes
+    * [Inno Setup](http://www.jrsoftware.org/isdl.php) is used to create a Windows installer.
     * Need to use [Resource Tuner](http://www.heaventools.com/download-resource-editor.htm) to edit the internal resources (Icons, names, versions, and descriptions) of the nw.exe (later BlocklyProp Launcher.ede).
     * Need to use [IcoFx](https://icofx.ro) (if needed) to edit the .ico (Win) and/or .icns (Mac) files to be used as resources of the above.
