@@ -1,14 +1,14 @@
 These steps need to be performed on a [pre-configured development system](https://github.com/parallaxinc/BlocklyPropClient/wiki/Developers) every time a new installation package is desired.
 
-## Windows Building & Packaging
+## Windows Packaging
 _These instructions are incomplete and inaccurate_
-  * Build the BlocklyProp Launcher
+  * Checkout the desired BlocklyProp Launcher version
     * Open a command window
     * Check out the needed branch from the _BlocklyPropClient_Web_ repository
       * in Git command line: 
         * _$ cd C:\Users\{username}\{folder}\BlocklyPropLauncher_
         * _$ git checkout origin {branch}_
-    * That's it! the source can be run from here- there's no need for a build process; however, releasing and packing tasks extra steps
+    * NOTE: The source can be run from here- no build process needed; however, follow extra steps below to package for Windows
   * Make Release
     * Run the build script from within the repository directory:
       * _$ ./MakeRelease_
