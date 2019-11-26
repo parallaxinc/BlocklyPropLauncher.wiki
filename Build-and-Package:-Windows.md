@@ -20,7 +20,7 @@ _These instructions are incomplete and inaccurate_
     * Save it to **<project folder>/package/win-resources/**
     * Extract it into **<project folder>/package/win-resources/nwjs/dependencies/** folder
     * Move (don't copy) the **nw.exe** file from the **dependencies** folder up into the **nwjs** folder
-    * Rename the **nw.exe** file to **nw-v#.##.#-win-xAA.exe** _;where # and A exactly matches that of the stable release archive file_
+    * Rename the **nw.exe** file to **nw-v#.##.#-win-xAA.exe** _;where # and A exactly matches that of the stable release archive file and the bit-size (32 or 64 bit) of the system, respectively_
     * Touch-up **nw-v#*.exe** file's attributes
       * Open the **nw-v#*.exe** file using Resource Tuner
       * Replace the *Icon Group > IDR_MAINFRAME English* with the **blocklyprop.ico** file
