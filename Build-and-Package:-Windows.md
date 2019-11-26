@@ -50,6 +50,8 @@ _These instructions are incomplete and inaccurate_
     * Run InnoSetup
     * Open the installer script
       * _File > Open_ the .iss file: _C:\Users\{username}\{folder}\BlocklyPropLauncher\package\blocklyproplauncher-installer.iss_
+      * Find and update the MyAppVersion value according to the app version
+      * Save updated file
       * Select _Build > Compile_
     * Now the installer executable will be in the **./release_exe** subfolder
     * Rename the installer to: Setup-BPLauncher-v#.#.#.exe __;where # is the proper application version number__
