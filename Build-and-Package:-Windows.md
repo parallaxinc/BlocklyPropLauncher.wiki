@@ -41,8 +41,10 @@ _These instructions are incomplete and inaccurate_
   * Touch up **BPLauncher.exe** product version
     * Open newly-created **dependencies/BPLauncher.exe** file using Resource Tuner
       * Update the *Version > 1: English* items as follows:
+        * In the explorer pane (left side), expand _Version_ and select the _1: English (United States)_ item 
         * In the **Object Inspector** (lower-left), set the File Version's Major, Minor, and Release properly (do not change the Product Version)
         * Click the "F" button to update the FileVersion string.  Remove the build value, if desired
+      * Save the file, BPLauncher.exe
     * Code-sign the BPLauncher.exe
   * Package BlocklyProp Launcher
     * Run InnoSetup
