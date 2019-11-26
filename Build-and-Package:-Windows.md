@@ -37,6 +37,7 @@ _These instructions are incomplete and inaccurate_
     * From inside the **<project_folder>/package/win-resources/nwjs/dependencies/** folder...
       * Open a CMD window (not Git Bash)
       * Run this command: ```copy /b ..\nw-v*.exe + ..\..\..\..\BPL_v*.zip BPLauncher.exe```
+      * Choose Yes when asked to overwrite the BPLauncher.exe
   * Touch up **BPLauncher.exe** product version
     * Open newly-created **dependencies/BPLauncher.exe** file using Resource Tuner
       * Update the *Version > 1: English* items as follows:
