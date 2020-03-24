@@ -32,10 +32,11 @@ Verify FTDI's driver is running:
 * Do _not use_ any FTDI driver on macOS 10.15 "Catalina" (or later); it's not needed as Mac's included driver works
 
 ## NW.js Wrapped Apps on Catalina
-* Gatekeeper on Catalina prevents apps from running unless they are developer signed and Apple notarized.
-  * Can be [overridden by administrators](https://support.apple.com/en-us/HT202491) but it remains confusing and nagging.
+* This [NWJS Issue](https://github.com/nwjs/nw.js/issues/7117) details the struggle others are experiencing.  It was instrumental in getting the NWJS-wrapped BlocklyProp Launcher notarized and runnable on Catalina.
+* Gatekeeper on Catalina prevents apps from running unless they are developer-signed and Apple-notarized.
+  * Can only be [overridden by administrators](https://support.apple.com/en-us/HT202491) but it remains confusing and nagging.
 * NWJS's app bundle contains many libraries and helper applications (bundles), all of which need to be signed (by either the NWJS team or by Parallax) in order for Apple issue a successful notarization.
-* Apps need special permissions (called entitlements) in order to run and to have access to resources they need to properly function.
+* Apps need to be signed with the _hardened runtime_ special permissions (called entitlements) in order to run and to have access to resources they need to properly function.  These entitlements
   * NWJS seems to require the `com.apple.security.cs.allow-unsigned-executable-memory` entitlement set to true in order for it to read it's bundle-embedded app (in /Resources/app.nw/ folder).  Without this entitlement, the bundle starts NWJS and fails silently (only showing an NWJS menu but no application window).
 
 ## Future Apple Requirements
