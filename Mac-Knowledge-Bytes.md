@@ -36,8 +36,17 @@ Verify FTDI's driver is running:
 * Gatekeeper on Catalina prevents apps from running unless they are developer-signed and Apple-notarized.
   * Can only be [overridden by administrators](https://support.apple.com/en-us/HT202491) but it remains confusing and nagging.
 * NWJS's app bundle contains many libraries and helper applications (bundles), all of which need to be signed (by either the NWJS team or by Parallax) in order for Apple issue a successful notarization.
-* Apps need to be signed with the _hardened runtime_ special permissions (called entitlements) in order to run and to have access to resources they need to properly function.  These entitlements
-  * NWJS seems to require the `com.apple.security.cs.allow-unsigned-executable-memory` entitlement set to true in order for it to read it's bundle-embedded app (in /Resources/app.nw/ folder).  Without this entitlement, the bundle starts NWJS and fails silently (only showing an NWJS menu but no application window).
+* Apps need to be signed with the _hardened runtime_ attribute as well as with app-specific special permissions (called entitlements) in order to run properly (as a hardened runtime) and have access to resources they need.
+  * NWJS seems to require the `com.apple.security.cs.allow-unsigned-executable-memory` entitlement be set to true in order for it to read it's bundle-embedded app (in its /Resources/app.nw/ folder).  Without this entitlement, the OS starts NWJS and fails silently (only showing an NWJS menu but no application window).
+
+## Code Signing In Depth
+See article about [Apple's macOS Code Signing In Depth](https://developer.apple.com/library/archive/technotes/tn2206/_index.html)
+
+## Random Knowledge Bytes (Needs Organizing)
+* Using Finder's Duplicate feature (on an NWJS bundle) makes a copy of the NWJS-wrapped app but keeps symbolic links to the original nodes.  Later, if the original is moved to trash, the _duplicate's_ symbolic links now point to the trash.
+  * The same behavior may be true of Finder's Copy feature - this seemed to be the behavior witnessed.
+  * A potential solution is to use the command-line copy; however, developers [have noted](https://stackoverflow.com/questions/221267/copying-symbolic-links-in-mac-os-x) the [same problems](https://superuser.com/questions/138587/how-to-copy-symbolic-links).
+    * It appears that modern versions of macOS support `cp -a` which maintains symbolic links
 
 ## Future Apple Requirements
 * It's been said that Apple will eventually require both _hardened runtime_ and _sandboxing_ in macOS apps.  These are two different things- [read more](https://lapcatsoftware.com/articles/hardened-runtime-sandboxing.html).
