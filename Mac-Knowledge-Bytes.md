@@ -47,6 +47,58 @@ See article about [Apple's macOS Code Signing In Depth](https://developer.apple.
   * The same behavior may be true of Finder's Copy feature - this seemed to be the behavior witnessed.
   * A potential solution is to use the command-line copy; however, developers [have noted](https://stackoverflow.com/questions/221267/copying-symbolic-links-in-mac-os-x) the [same problems](https://superuser.com/questions/138587/how-to-copy-symbolic-links).
     * It appears that modern versions of macOS support `cp -a` which maintains symbolic links
+### Entitlements File
+At the time of this writing, the entitlements below (see "<key>...</key>" values) are required to get the BlocklyProp Launcher to fully run (after install) on macOS 10.15.3 "Catalina."  This is from the neededToRun.entitlements file in the repo and is used by the codesign app (called by the "mac_sign..." script).
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>com.apple.security.automation.apple-events</key>
+	<true/>
+	<key>com.apple.security.device.audio-input</key>
+	<true/>
+	<key>com.apple.security.device.camera</key>
+	<true/>
+	<key>com.apple.security.personal-information.addressbook</key>
+	<true/>
+	<key>com.apple.security.personal-information.calendars</key>
+	<true/>
+        <key>com.apple.security.cs.allow-unsigned-executable-memory</key>
+        <true/>
+</dict>
+</plist>
+```
+### Terminal History
+```
+cd ../dist/BlocklyPropLauncher.app/Contents/Frameworks/nwjs\ Framework.framework/Versions/Current/Libraries
+
+codesign -s "Developer ID Application" --deep -f -v --options runtime --timestamp --entitlements "../../../../../../../../package/mac-resources/neededToRun.entitlements" "libEGL.dylib"
+
+codesign -s "Developer ID Application" --deep -f -v --options runtime --timestamp --entitlements "../../../../../../../../package/mac-resources/neededToRun.entitlements" "libGLESv2.dylib"
+
+codesign -s "Developer ID Application" --deep -f -v --options runtime --timestamp --entitlements "../../../../../../../../package/mac-resources/neededToRun.entitlements" "libswiftshader_libEGL.dylib"
+
+codesign -s "Developer ID Application" --deep -f -v --options runtime --timestamp --entitlements "../../../../../../../../package/mac-resources/neededToRun.entitlements" "libswiftshader_libGLESv2.dylib"
+
+cd ../dist/BlocklyPropLauncher.app/Contents/Frameworks/nwjs\ Framework.framework
+
+codesign -s "Developer ID Application" --deep -f -v --options runtime --timestamp --entitlements "../../../../../package/mac-resources/neededToRun.entitlements" "nwjs Framework"
+
+codesign -vvvv --deep --strict nwjs\ Framework
+
+cd ../../../../../  
+
+cd package
+
+./mac_app_sign_and_package.sh -a "BlocklyPropLauncher" -v 0.11.1 -d
+
+xcrun altool --notarize-app --primary-bundle-id "BlocklyPropLauncher" --username "jmartin@parallax.com" --file "../dist/BlocklyPropLauncher-0.11.1-setup-MacOS.pkg"
+
+xcrun altool -u "jmartin@parallax.com" --notarization-info d5aedf84-ea23-4e19-a035-c925bed389dd
+
+xcrun stapler staple -v ../dist/BlocklyPropLauncher-0.11.1-setup-MacOS.pkg
+```
 
 ## Future Apple Requirements
 * It's been said that Apple will eventually require both _hardened runtime_ and _sandboxing_ in macOS apps.  These are two different things- [read more](https://lapcatsoftware.com/articles/hardened-runtime-sandboxing.html).
