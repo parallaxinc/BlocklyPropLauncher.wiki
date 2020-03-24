@@ -14,6 +14,17 @@ A collection of Mac-specific details, history, and tips.
   * Caused system conflicts on some computers when FTDI's driver was installed (occasional Kernel Panics)
     * The occurrence of this grew very rare as time when on (later versions after Mavericks seemed to solve it)
   * Sometimes needed manual administrative help to prevent problems; see [KEXT Admin Tips](#KEXT-Admin-Tips)
+### macOS Mojave (10.14)
+  * Apple introduced app _hardened runtime_, _entitlements_, _notarization_, and _stapling_.
+    * These are optional features in Mojave and required in Catalina.
+  * FTDI drivers are still required (v2.4.2)
+### macOS Catalina and beyond (10.15+)
+  * Apple enforced app _hardened runtime_, _entitlements_, and _notarization_.
+  * Apple introduced _[system extensions](#System-Extensions)_ and deprecated _kernel extensions_ for third-party use.
+    * 
+
+## System Extensions
+https://developer.apple.com/documentation/systemextensions
 
 ## KEXT Admin Tips
 Manually disable Apple's kext driver: `sudo kextunload -b com.apple.driver.AppleUSBFTDI`
