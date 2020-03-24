@@ -20,8 +20,10 @@ A collection of Mac-specific details, history, and tips.
   * FTDI drivers are still required (v2.4.2)
 ### macOS Catalina and beyond (10.15+)
   * Apple enforced app _hardened runtime_, _entitlements_, and _notarization_.
-  * Apple introduced _[system extensions](#System-Extensions)_ and deprecated _kernel extensions_ for third-party use.
-    * 
+  * Apple introduced _[system extensions](#System-Extensions)_ (dext) and deprecated _kernel extensions_ (kext) for third-party use.
+    * Accordingly, Apple's built-in FTDI support changed from kext to dext
+      * Stored here `/System/Library/DriverExtensions/DriverKit.AppleUSBFTDI.dext`
+      * Works great (on hosts, not on VMs for an unknown reason)
 
 ## System Extensions
 https://developer.apple.com/documentation/systemextensions
@@ -41,6 +43,7 @@ Verify FTDI's driver is running:
 * Do not use v2.3 (suffers a "surprise removal" bug)
 * Use v2.4.2 _only_ on macOS 10.12 "Sierra" through macOS 10.14 "Mojave"
 * Do _not use_ any FTDI driver on macOS 10.15 "Catalina" (or later); it's not needed as Mac's included driver works
+* FTDI's v2.4.2 driver (re-signed and re-released 2019-12-24) will not install in Catalina (or Mojave?) due to Apple discontinuing their kext-signing permission on their Developer ID.  FTDI is begging Apple to reissue their Developer ID with the kext-signing permission.  Meanwhile, Parallax still maintains the formerly-signed v2.4.2 that still installs on Mojave and runs properly.
 
 ## NW.js Wrapped Apps on Catalina
 * This [NWJS Issue](https://github.com/nwjs/nw.js/issues/7117) details the struggle others are experiencing.  It was instrumental in getting the NWJS-wrapped BlocklyProp Launcher notarized and runnable on Catalina.
