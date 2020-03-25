@@ -1,5 +1,5 @@
 # Mac Requirements and Tips
-A collection of Mac-specific details, history, and tips.
+A collection of Mac-specific details, history, and tips.  This is not meant to be step-by-step instructions, nor is it all required reading, but rather it's a knowledge collection for reference as-needed.
 
 ## macOS Version Differences
 ### Mac OS X Mavericks through macOS High Sierra (10.9 - 10.13)
