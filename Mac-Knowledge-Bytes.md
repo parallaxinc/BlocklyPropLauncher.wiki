@@ -114,5 +114,26 @@ xcrun altool -u "jmartin@parallax.com" --notarization-info d5aedf84-ea23-4e19-a0
 xcrun stapler staple -v ../dist/BlocklyPropLauncher-0.11.1-setup-MacOS.pkg
 ```
 
+### Console History
+```
+com.apple.security.automation.apple-events
+com.apple.security.device.audio-input
+com.apple.security.device.camera
+com.apple.security.personal-information.addressbook
+com.apple.security.personal-information.calendars
+
+
+
+Prompting policy for hardened runtime; service: kTCCServiceMicrophone requires entitlement com.apple.security.device.audio-input but it is missing for REQ:{ID: io.nwjs.nwjs, PID[1666], auid: 501, euid: 501, binary path: '/Applications/BlocklyPropLauncher.app/Contents/MacOS/nwjs'}
+
+Prompting policy for hardened runtime; service: kTCCServiceCamera requires entitlement com.apple.security.device.camera but it is missing for REQ:{ID: io.nwjs.nwjs, PID[1666], auid: 501, euid: 501, binary path: '/Applications/BlocklyPropLauncher.app/Contents/MacOS/nwjs'}
+
+Prompting policy for hardened runtime; service: kTCCServiceAddressBook requires entitlement com.apple.security.personal-information.addressbook but it is missing for ACC:{ID: io.nwjs.nwjs, PID[1666], auid: 501, euid: 501, binary path: '/Applications/BlocklyPropLauncher.app/Contents/MacOS/nwjs'}, REQ:{ID: com.apple.mds, PID[118], auid: 0, euid: 0, binary path: '/System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mds'}
+
+Prompting policy for hardened runtime; service: kTCCServiceCalendar requires entitlement com.apple.security.personal-information.calendars but it is missing for ACC:{ID: io.nwjs.nwjs, PID[1666], auid: 501, euid: 501, binary path: '/Applications/BlocklyPropLauncher.app/Contents/MacOS/nwjs'}, REQ:{ID: com.apple.mds, PID[118], auid: 0, euid: 0, binary path: '/System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mds'}
+
+Prompting policy for hardened runtime; service: kTCCServiceAppleEvents requires entitlement com.apple.security.automation.apple-events but it is missing for ACC:{ID: io.nwjs.nwjs, PID[1666], auid: 501, euid: 501, binary path: '/Applications/BlocklyPropLauncher.app/Contents/MacOS/nwjs'}, REQ:{ID: com.apple.appleeventsd, PID[308], auid: 55, euid: 55, binary path: '/System/Library/CoreServices/appleeventsd'}
+```
+
 ## Future Apple Requirements
 * It's been said that Apple will eventually require both _hardened runtime_ and _sandboxing_ in macOS apps.  These are two different things- [read more](https://lapcatsoftware.com/articles/hardened-runtime-sandboxing.html).
