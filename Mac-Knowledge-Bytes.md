@@ -43,8 +43,8 @@ Verify FTDI's driver is running:
 Staged FTDI Driver:
 * Upon reboot, system will create a prelinked kext in /Library/StagedExtensions/Library/Extensions/FTDIUSBSerialDriver.kext based on files present in /Library/Extensions.  These staged extensions will get loaded early upon every boot.  
   * To remove the driver fully:
-    * It first needs to be removed from /Library/Extensions, then
-    * `ls /Library/StagedExtensions/Library/Extensions/` to verify the FTDIUSESerialDriver.kext file is there, and if it is
+    * `sudo rm -r /Library/Extensions/FTDIUSBSerialDriver.kext/`
+    * `ls /Library/StagedExtensions/Library/Extensions/` to verify the FTDIUSESerialDriver.kext file is there, and if it is...
     * `sudo kextcache --prune-staging`
 
 ## FTDI Driver (Mac)
