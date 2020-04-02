@@ -9,6 +9,7 @@ A collection of Mac-specific details, history, and tips.  This is not meant to b
 * Introduced a new required destination for third-party driver installation destination
   * from `/System/Library/Extensions/`
   * to `/Library/Extensions/` (FTDI's driver must go here)
+    * See "Staged Kexts" in [KEXT Admin Tips](#KEXT-Admin-Tips) for additional information
 * Apple's FTDI driver (AppleUSBFTDI.kext)
   * Didn't support all features Parallax needs (namely, DTR support was missing or inadequate)
   * Caused system conflicts on some computers when FTDI's driver was installed (occasional Kernel Panics)
@@ -38,6 +39,13 @@ Verify FTDI's driver is running:
 * `kextstat | grep FTDI`
   * If all is well, it will report a line of information with the FTDI driver (not the Apple driver) listed in reverse-domain form (`com.FTDI.driver.FTDIUSBSerialDriver`).
   * If something's wrong, it won't report anything, or it will report the Apple driver instead (`com.apple.driver.AppleUSBFTDI`).
+
+Staged FTDI Driver:
+* Upon reboot, system will create a prelinked kext in /Library/StagedExtensions/Library/Extensions/FTDIUSBSerialDriver.kext based on files present in /Library/Extensions.  These staged extensions will get loaded early upon every boot.  
+  * To remove the driver fully:
+    * It first needs to be removed from /Library/Extensions, then
+    * `ls /Library/StagedExtensions/Library/Extensions/` to verify the FTDIUSESerialDriver.kext file is there, and if it is
+    * `sudo kextcache --prune-staging`
 
 ## FTDI Driver (Mac)
 * Do not use v2.3 (suffers a "surprise removal" bug)
