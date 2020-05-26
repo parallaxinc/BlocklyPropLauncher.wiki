@@ -1,7 +1,6 @@
 These steps need to be performed on a [pre-configured development system](https://github.com/parallaxinc/BlocklyPropClient/wiki/Developers) every time a new installation package is desired.
 
 ## Windows Packaging
-_These instructions are incomplete and inaccurate_
   * Checkout the desired BlocklyProp Launcher version
     * Open a command window
     * Check out the needed branch from the _BlocklyPropClient_Web_ repository
@@ -48,7 +47,7 @@ _These instructions are incomplete and inaccurate_
       * Save the file, BPLauncher.exe
     * Code-sign the BPLauncher.exe
   * Package BlocklyProp Launcher
-    * Run InnoSetup
+    * Run Inno Setup Compiler
     * Open the installer script
       * _File > Open_ the .iss file: _C:\Users\{username}\{folder}\BlocklyPropLauncher\package\blocklyproplauncher-installer.iss_
       * Find and update the MyAppVersion value according to the app version
