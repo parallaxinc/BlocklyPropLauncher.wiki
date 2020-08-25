@@ -17,7 +17,7 @@ These steps need to be performed on a [pre-configured development system](https:
         * _IMPORTANT_ Delete any previous BPL*.zip archives (or the script in the "Append..." step below will fail)
   * Download and touch-up desired nw.js release
     * Download stable release (not -rcx, -alphax, or -betax) from http://dl.nwjs.io/
-    * Save it to **<project folder>/package/win-resources/**
+    * Save it to **<project folder>/package/win-resources/nwjs/**
     * Extract it into **<project folder>/package/win-resources/nwjs/dependencies/** folder
     * Move (don't copy) the **nw.exe** file from the **dependencies** folder up into the **nwjs** folder
     * Rename the **nw.exe** file to **nw-v#.##.#-win-xAA.exe** _;where # and A exactly matches that of the stable release archive file and the bit-size (32 or 64 bit) of the system, respectively_
