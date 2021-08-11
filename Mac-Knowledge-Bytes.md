@@ -121,7 +121,24 @@ xcrun altool -u "jmartin@parallax.com" --notarization-info d5aedf84-ea23-4e19-a0
 
 xcrun stapler staple -v ../dist/BlocklyPropLauncher-0.11.1-setup-MacOS.pkg
 ```
+### New Instructions With Scripts
+```
+BlocklyProp_Launcher % ./MakeRelease
 
+(copy contents of Release folder to the nwjs app bundle at Contents/Resources/app.nw)
+
+(Open nwjs app bundle's Contents/Info.plist with XCode and set the "Bundle versions string, short" value to the proper version number)
+
+BlocklyProp_Launcher % cd ./package
+
+package % ./mac_app_sign_and_package.sh -a "BlocklyPropLauncher" -v 0.11.2 -d
+
+package % ./mac_app_verify_signatures.sh -a "BlocklyPropLauncher"
+
+package % ./mac_app_notarize.sh -a "BlocklyPropLauncher" -v 0.11.2 -d jmartin@parallax.com 
+
+package % ./mac_app_staple.sh -a "BlocklyPropLauncher" -v 0.11.2
+```
 ### Console History
 ```
 com.apple.security.automation.apple-events
