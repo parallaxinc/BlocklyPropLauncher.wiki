@@ -144,6 +144,8 @@ package % ./mac_app_notarize.sh -a "BlocklyPropLauncher" -v 1.0.4 -d jmartin@par
 
 (IF NOTARIZATION EMAIL RESPONSE IS SUCCESSFUL...)
 package % ./mac_app_staple.sh -a "BlocklyPropLauncher" -v 1.0.4
+
+package % mv ../dist/BlocklyPropLauncher-1.0.4-setup-MacOS.pkg ../dist/Setup-BPLauncher-1.0.4-MacOS.pkg
 ```
 ### Console History
 ```
