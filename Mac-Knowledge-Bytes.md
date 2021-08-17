@@ -138,9 +138,9 @@ package % ./mac_app_sign_and_package.sh -a "BlocklyPropLauncher" -v 1.0.4 -d
 (OPTIONAL) package % ./mac_app_verify_signatures.sh -a "BlocklyPropLauncher"
 
 package % ./mac_app_notarize.sh -a "BlocklyPropLauncher" -v 1.0.4 -d jmartin@parallax.com 
-    NOTES: 1) After entering password, the CLI will appear frozen for a couple minutes; it's okay, it's uploading the package to Apple's notary service.
-           2) Use the App Notarization password (from Apple Developer account in password database)
-           3) If no errors reported, wait for notarization email.
+    NOTES: 1) Use the App Notarization password (from Apple Developer account in password database)
+           2) After entering password, the CLI will appear frozen for a couple minutes; it's okay, it's uploading the package to Apple's notary service.
+           3) If no errors are reported, wait for notarization email.
 
 (IF NOTARIZATION EMAIL RESPONSE IS SUCCESSFUL...)
 package % ./mac_app_staple.sh -a "BlocklyPropLauncher" -v 1.0.4
