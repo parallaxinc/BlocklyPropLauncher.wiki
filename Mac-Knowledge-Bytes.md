@@ -126,8 +126,10 @@ xcrun stapler staple -v ../dist/BlocklyPropLauncher-0.11.1-setup-MacOS.pkg
 BlocklyProp_Launcher % ./MakeRelease
 
 (copy contents of Release folder to the nwjs app bundle at Contents/Resources/app.nw)
+(This is achieved in Finder by navigating to the dist/ subfolder, finding the BlocklyPropLauncher app, right-click > Show Package Contents, then follow path above and paste)
 
 (Open nwjs app bundle's Contents/Info.plist with XCode and set the "Bundle versions string, short" value to the proper version number)
+(NOTE: The mac_app_sign_and_package script below says it's setting the version, but it fails to do so)
 
 BlocklyProp_Launcher % cd ./package
 
