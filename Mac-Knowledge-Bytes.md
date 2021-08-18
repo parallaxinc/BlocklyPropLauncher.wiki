@@ -144,6 +144,8 @@ package % ./mac_app_notarize.sh -a "BlocklyPropLauncher" -v 1.0.4 -d jmartin@par
 
 (IF NOTARIZATION EMAIL RESPONSE IS SUCCESSFUL...)
 package % ./mac_app_staple.sh -a "BlocklyPropLauncher" -v 1.0.4
+    NOTE: It may complain near the end of the response output that "We do not know how to deal with trailer version..." but this doesn't seem to be fatal
+          as it later reports "The staple and validate action worked!"
 
 package % mv ../dist/BlocklyPropLauncher-1.0.4-setup-MacOS.pkg ../dist/Setup-BPLauncher-1.0.4-MacOS.pkg
 ```
