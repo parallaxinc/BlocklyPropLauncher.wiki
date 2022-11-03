@@ -27,6 +27,9 @@ These steps need to be performed on a [pre-configured development system](https:
       * Set the "Icon file" value to BlocklyProp.icns
       * Set the "Bundle versions string, short" value to the proper Major, Minor, and Release number of the BlocklyProp Launcher app
       * All the rest can stay as-is.  Save the file and quit XCode.
+    * Dequarantine the app bundle (else gatekeeper will refuse to let it run)
+      * Forcefully dequarantine the app bundle with: _xattr -d com.apple.quarantine BlocklyPropLauncher.app_
+    * NOTE: The app bundle's icon may not appear properly in Finder right away.  It will resolve itself when the app bundle is signed in later steps, below.
   * Make Release
     * Run the build script from within the repository directory:
       * _$ ./MakeRelease_
