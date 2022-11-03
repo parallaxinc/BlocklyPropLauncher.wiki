@@ -8,19 +8,38 @@ These steps need to be performed on a [pre-configured development system](https:
         * _$ cd /Users/{username}/{folder}/BlocklyProp_Launcher_
         * _$ git checkout origin {branch}_
     * NOTE: The source can be run from here- no build process needed; however, follow extra steps below to package for Mac
+  * If needed, download and touch-up desired nw.js release (normally can reuse the existing one on dev computer from previous sessions)
+    * Download stable release (not -rcx, -alphax, or -betax) from http://dl.nwjs.io/
+    * Extract the downloaded archive
+    * Find extracted subfolder and locate nwjs.app within it
+    * Move nwjs.app to the **./dist** subfolder
+    * Rename the nwjs.app file to BlocklyPropLauncher.app
+    * Touch-up BlocklyPropLauncher.app 
+      * Copy the **./package/mac-resources/BlocklyProp.icns** file (we'll use it soon)
+      * On BlocklyPropLauncher.app, right-click > Show Package Contents
+        * Then navigate to Contents/Resources subfolder
+        * Move the app.icns file to trash
+        * Paste the BlocklyProp.icns file in its place
+      * Navigate to the Contents subfolder
+      * Open BlocklyPropLauncher app bundle's Info.plist file with XCode
+      * Set the "Bundle display name" value to "BlocklyProp Launcher" (including quotes; that's important)
+      * Note that the "Executable file" should already be nwjs
+      * Set the "Icon file" value to BlocklyProp.icns
+      * Set the "Bundle versions string, short" value to the proper Major, Minor, and Release number of the BlocklyProp Launcher app
+      * All the rest can stay as-is.  Save the file and quit XCode.
   * Make Release
     * Run the build script from within the repository directory:
       * _$ ./MakeRelease_
         * This builds and stores the application files in the **./release** subfolder
   * Copy release to app bundle
-    * Copy the contents of the **./release** folder (the contents, not the folder) into the nwjs app bundle's Contents/Resources/app.nw subfolder
+    * Copy the contents of the **./release** folder (the contents, not the folder) into the BlocklyPropLauncher app bundle's Contents/Resources/app.nw subfolder (create the folder if new nwjs app release was downloaded and touched up (from steps above)
         * This can be achieved in Finder by...
           * navigating to the **./dist** subfolder,
           * finding the BlocklyPropLauncher app,
           * right-click > Show Package Contents,
           * then navigate to Contents/Resources/app.nw subfolder and paste
-  * Touch up **BlocklyPropLauncher app** product version
-    * Open nwjs app bundle's Contents/Info.plist file with XCode and set the "Bundle versions string, short" value to the proper Major, Minor, and Release number
+  * Touch up **BlocklyPropLauncher app** product version (NOTE: This step is already done if a new nwjs app release was downloaded and touched up; from steps above)
+    * Open BlocklyPropLauncher app bundle's Contents/Info.plist file with XCode and set the "Bundle versions string, short" value to the proper Major, Minor, and Release number of the BlocklyProp Launcher app
       * NOTE: At the time of this writing, the mac_app_sign_and_package script below says it's setting the version, but it fails to actually do so
   * Sign and Package BlocklyProp Launcher
     * _$ cd ./package_
