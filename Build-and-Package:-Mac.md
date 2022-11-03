@@ -14,6 +14,8 @@ These steps need to be performed on a [pre-configured development system](https:
     * Find extracted subfolder and locate nwjs.app within it
     * Move nwjs.app to the **./dist** subfolder
     * Rename the nwjs.app file to BlocklyPropLauncher.app
+    * Dequarantine the entire app bundle (else gatekeeper may refuse to let it run and the signed/notarized installer will create an invalid bundle)
+      * Dequarantine recursively with: _xattr -d -r com.apple.quarantine BlocklyPropLauncher.app_
     * Touch-up BlocklyPropLauncher.app 
       * Copy the **./package/mac-resources/BlocklyProp.icns** file (we'll use it soon)
       * On BlocklyPropLauncher.app, right-click > Show Package Contents
@@ -27,8 +29,6 @@ These steps need to be performed on a [pre-configured development system](https:
       * Set the "Icon file" value to BlocklyProp.icns
       * Set the "Bundle versions string, short" value to the proper Major, Minor, and Release number of the BlocklyProp Launcher app
       * All the rest can stay as-is.  Save the file and quit XCode.
-    * Dequarantine the app bundle (else gatekeeper will refuse to let it run)
-      * Forcefully dequarantine the app bundle with: _xattr -d com.apple.quarantine BlocklyPropLauncher.app_
     * NOTE: The app bundle's icon may not appear properly in Finder right away.  It will resolve itself when the app bundle is signed in later steps, below.
   * Make Release
     * Run the build script from within the repository directory:
