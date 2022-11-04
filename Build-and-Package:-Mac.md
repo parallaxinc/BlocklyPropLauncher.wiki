@@ -1,4 +1,4 @@
-These steps need to be performed on a [pre-configured development system](https://github.com/parallaxinc/BlocklyPropClient/wiki/Developers) every time a new installation package is desired.  Most steps (and their substeps) are frequent, unless marked "[rare]."
+These steps need to be performed on a [pre-configured development system](https://github.com/parallaxinc/BlocklyPropLauncher/wiki/Developers) every time a new installation package is desired.  Most steps (and their substeps) are frequent, unless marked "[rare]."
 
 The following steps were created from multiple sessions of performing the process.  There are also a number of [Mac Knowledge Bytes](https://github.com/parallaxinc/BlocklyPropLauncher/wiki/Mac-Knowledge-Bytes) some of these steps were created from; they are not required reading, but may contain some useful "gems" of information.
 
