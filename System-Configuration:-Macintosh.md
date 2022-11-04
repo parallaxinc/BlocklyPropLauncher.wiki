@@ -1,4 +1,4 @@
-These configuration steps need only be done once per development system.  Once done, follow the [Build and Package steps](https://github.com/parallaxinc/BlocklyPropClient/wiki/Build-and-Package:-Macintosh).
+These configuration steps need only be done once per development system.  Once done, follow the [Build and Package steps](https://github.com/parallaxinc/BlocklyPropLauncher/wiki/Build-and-Package:-Mac).
 
 ## Macintosh Configuration
 
@@ -13,4 +13,4 @@ These configuration steps need only be done once per development system.  Once d
     * {This process is complicated and has not been documented by Parallax}
 
 ## Build and Package
-After configuration (above), follow the [Build and Package steps](https://github.com/parallaxinc/BlocklyPropLauncher/wiki/Build-and-Package:-Macintosh).
+After configuration (above), follow the [Build and Package steps](https://github.com/parallaxinc/BlocklyPropLauncher/wiki/Build-and-Package:-Mac).
