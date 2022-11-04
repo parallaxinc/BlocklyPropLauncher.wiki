@@ -1,4 +1,4 @@
-These steps need to be performed on a [pre-configured development system](https://github.com/parallaxinc/BlocklyPropClient/wiki/Developers) every time a new installation package is desired.
+These steps need to be performed on a [pre-configured development system](https://github.com/parallaxinc/BlocklyPropClient/wiki/Developers) every time a new installation package is desired.  Most steps (and their substeps) are frequent, unless marked "[rare]."
 
 ## Mac Packaging
   * Checkout the desired BlocklyProp Launcher version
@@ -8,7 +8,7 @@ These steps need to be performed on a [pre-configured development system](https:
         * _$ cd /Users/{username}/{folder}/BlocklyProp_Launcher_
         * _$ git checkout origin {branch}_
     * NOTE: The source can be run from here- no build process needed; however, follow extra steps below to package for Mac
-  * Download/Update nw.js release (if needed); this is a rarely-needed step as normally you can reuse the existing version on the developer computer from previous sessions
+  * [rare] Download/Update nw.js release (if needed); this is a rarely-needed step as normally you can reuse the existing version on the developer computer from previous sessions
     * Rename existing **.dist/BlocklyPropLauncher.app** to preserve it in case of error below
     * Download stable release (not -rcx, -alphax, or -betax) from http://dl.nwjs.io/
     * Extract the downloaded archive
