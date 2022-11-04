@@ -1,4 +1,4 @@
-These steps need to be performed on a [pre-configured development system](https://github.com/parallaxinc/BlocklyPropClient/wiki/Developers) every time a new installation package is desired.
+These steps need to be performed on a [pre-configured development system](https://github.com/parallaxinc/BlocklyPropLauncher/wiki/System-Configuration:-Windows) every time a new installation package is desired.
 
 ## Windows Packaging
   * Checkout the desired BlocklyProp Launcher version
