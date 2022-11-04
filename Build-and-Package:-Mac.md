@@ -62,8 +62,9 @@ The following steps were created from multiple sessions of performing the proces
           1. Use the App Notarization password (from the Apple Developer account in our password database)
           2. After entering password, the CLI will appear frozen for a couple minutes; it's okay, it's uploading the package to Apple's notary service
           3. If no errors are reported, wait for notarization email (which may be a few minutes)
-              * It comes to the Apple Developer account email  
-      * If notarization arrives and was successful...
+              * It comes to the Apple Developer account email
+          4. When the email arrives, if it reports success, this means Apple has reviewed the app and give it their stamp of approval (called a notarization ticket) signifying that it does not contain any known malicious software.  Their servers communicate the approval information to any macOS Gatekeepers that question it; however, the app needs to have the notarization ticket attached to it; the next step.   
+      * If notarization arrives and was successful, staple the notarization ticket to the app...
          * _$ ./mac_app_staple.sh -a "BlocklyPropLauncher" -v #.#.#_ __;where #.#.# is the proper application version number__
            * NOTE: It may complain near the end of the response output that "We do not know how to deal with trailer version..." but this issue doesn't seem to be fatal as it later reports "The staple and validate action worked!"
     * Rename installer
