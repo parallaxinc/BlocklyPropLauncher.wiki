@@ -7,7 +7,7 @@ To build and package BlocklyProp Launcher, configure your system and then perfor
 ## System Configuration
 These steps need only be done once per development system used.
 * [Windows](https://github.com/parallaxinc/BlocklyPropLauncher/wiki/System-Configuration:-Windows)
-* [Macintosh]() - TBD
+* [Macintosh](https://github.com/parallaxinc/BlocklyPropLauncher/wiki/System-Configuration:-Macintosh)
 
 ## Building & Packaging
 These steps need to be performed on the pre-configured development system every time a new installation package is desired.
