@@ -121,6 +121,9 @@ xcrun altool -u "{apple_developer_email_address}" --notarization-info d5aedf84-e
 
 xcrun stapler staple -v ../dist/BlocklyPropLauncher-0.11.1-setup-MacOS.pkg
 ```
+NOTE: Any reference to {apple_developer_email_address} must be replaced by the Apple ID email address (Apple developer account) as shown in password database.
+
+
 ### New Instructions With Scripts
 ```
 BlocklyProp_Launcher % ./MakeRelease
