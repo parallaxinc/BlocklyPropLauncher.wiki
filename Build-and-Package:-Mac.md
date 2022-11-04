@@ -8,14 +8,18 @@ These steps need to be performed on a [pre-configured development system](https:
         * _$ cd /Users/{username}/{folder}/BlocklyProp_Launcher_
         * _$ git checkout origin {branch}_
     * NOTE: The source can be run from here- no build process needed; however, follow extra steps below to package for Mac
-  * If needed, download and touch-up desired nw.js release (normally can reuse the existing one on dev computer from previous sessions)
+  * Download/Update nw.js release (if needed); this is a rarely-needed step as normally you can reuse the existing version on the developer computer from previous sessions
     * Download stable release (not -rcx, -alphax, or -betax) from http://dl.nwjs.io/
     * Extract the downloaded archive
     * Find extracted subfolder and locate nwjs.app within it
-    * Move nwjs.app to the **./dist** subfolder
-    * Rename the nwjs.app file to BlocklyPropLauncher.app
-    * Dequarantine the entire app bundle (else gatekeeper may refuse to let it run and the signed/notarized installer will create an invalid bundle)
+    * Move nwjs.app bundle to the **./dist** subfolder
+    * Switch to **./dist** subfolder (for next few operations): _cd ./dist_
+    * Rename the nwjs.app bundle to BlocklyPropLauncher.app: _mv nwjs.app BlocklyPropLauncher.app_
+    * Dequarantine the entire app bundle (else gatekeeper may refuse to let it run locally)
       * Dequarantine recursively with: _xattr -d -r com.apple.quarantine BlocklyPropLauncher.app_
+    * Add permissions to read and execute for groups and other users on entire app bundle (else bundle will not run once installed)
+      * NOTE: Default permissions on new nwjs bundle are **rwx** for owner and **---** on executable, library, and some subfolders for group and other users, which makes it non-functional for all but owner once the installer places it in the Applications folder  
+      * Amend permissions recursively with: _sudo chmod -R g+r+x,o+r+x BlocklyPropLauncher.app/*_
     * Touch-up BlocklyPropLauncher.app 
       * Copy the **./package/mac-resources/BlocklyProp.icns** file (we'll use it soon)
       * On BlocklyPropLauncher.app, right-click > Show Package Contents
