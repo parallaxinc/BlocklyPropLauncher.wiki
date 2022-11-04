@@ -9,6 +9,7 @@ These steps need to be performed on a [pre-configured development system](https:
         * _$ git checkout origin {branch}_
     * NOTE: The source can be run from here- no build process needed; however, follow extra steps below to package for Mac
   * Download/Update nw.js release (if needed); this is a rarely-needed step as normally you can reuse the existing version on the developer computer from previous sessions
+    * Rename existing **.dist/BlocklyPropLauncher.app** to preserve it in case of error below
     * Download stable release (not -rcx, -alphax, or -betax) from http://dl.nwjs.io/
     * Extract the downloaded archive
     * Find extracted subfolder and locate nwjs.app within it
@@ -22,6 +23,7 @@ These steps need to be performed on a [pre-configured development system](https:
       * Amend permissions recursively with: _sudo chmod -R g+r+x,o+r+x BlocklyPropLauncher.app/*_
     * Touch-up BlocklyPropLauncher.app 
       * Copy the **./package/mac-resources/BlocklyProp.icns** file (we'll use it soon)
+        * NOTE: The icon should appear in Finder for the BlocklyProp.icns file; if it does not, it's because the repository has changed it somehow and you'll need to instead copy the file from the old **BlocklyPropLauncher.app/Contents/Resources** bundle
       * On BlocklyPropLauncher.app, right-click > Show Package Contents
         * Then navigate to Contents/Resources subfolder
         * Move the app.icns file to trash
