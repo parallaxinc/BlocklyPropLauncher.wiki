@@ -115,9 +115,9 @@ cd package
 
 ./mac_app_sign_and_package.sh -a "BlocklyPropLauncher" -v 0.11.1 -d
 
-xcrun altool --notarize-app --primary-bundle-id "BlocklyPropLauncher" --username "jmartin@parallax.com" --file "../dist/BlocklyPropLauncher-0.11.1-setup-MacOS.pkg"
+xcrun altool --notarize-app --primary-bundle-id "BlocklyPropLauncher" --username "{apple_developer_email_address}" --file "../dist/BlocklyPropLauncher-0.11.1-setup-MacOS.pkg"
 
-xcrun altool -u "jmartin@parallax.com" --notarization-info d5aedf84-ea23-4e19-a035-c925bed389dd
+xcrun altool -u "{apple_developer_email_address}" --notarization-info d5aedf84-ea23-4e19-a035-c925bed389dd
 
 xcrun stapler staple -v ../dist/BlocklyPropLauncher-0.11.1-setup-MacOS.pkg
 ```
@@ -137,7 +137,7 @@ package % ./mac_app_sign_and_package.sh -a "BlocklyPropLauncher" -v 1.0.4 -d
 
 (OPTIONAL) package % ./mac_app_verify_signatures.sh -a "BlocklyPropLauncher"
 
-package % ./mac_app_notarize.sh -a "BlocklyPropLauncher" -v 1.0.4 -d jmartin@parallax.com 
+package % ./mac_app_notarize.sh -a "BlocklyPropLauncher" -v 1.0.4 -d {apple_developer_email_address} 
     NOTES: 1) Use the App Notarization password (from Apple Developer account in password database)
            2) After entering password, the CLI will appear frozen for a couple minutes; it's okay, it's uploading the package to Apple's notary service.
            3) If no errors are reported, wait for notarization email.
@@ -149,6 +149,8 @@ package % ./mac_app_staple.sh -a "BlocklyPropLauncher" -v 1.0.4
 
 package % mv ../dist/BlocklyPropLauncher-1.0.4-setup-MacOS.pkg ../dist/Setup-BPLauncher-1.0.4-MacOS.pkg
 ```
+NOTE: Any reference to {apple_developer_email_address} must be replaced by the Apple ID email address (Apple developer account) as shown in password database.
+
 ### Console History
 ```
 com.apple.security.automation.apple-events
