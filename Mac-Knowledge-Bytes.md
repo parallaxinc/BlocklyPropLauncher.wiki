@@ -61,6 +61,9 @@ Staged FTDI Driver:
 * Apps need to be signed with the _hardened runtime_ attribute as well as with app-specific special permissions (called entitlements) in order to run properly (as a hardened runtime) and have access to resources they need.
   * NWJS seems to require the `com.apple.security.cs.allow-unsigned-executable-memory` entitlement be set to true in order for it to read it's bundle-embedded app (in its /Resources/app.nw/ folder).  Without this entitlement, the OS starts NWJS and fails silently (only showing an NWJS menu but no application window).
 
+## NW.js Wrapped Apps on Ventura
+* Recommend nwjs v0.69.1 (which includes Chrome v106.0.5249.61) on Ventura to resolve a failure-to-run issue for nwjs-wrapped apps.
+
 ## Code Signing In Depth
 See article about [Apple's macOS Code Signing In Depth](https://developer.apple.com/library/archive/technotes/tn2206/_index.html)
 
